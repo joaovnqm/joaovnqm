@@ -1,5 +1,5 @@
 <div align="center">
-<h1>E aí, Eu sou João Victor Macêdo!</h1>
+<h1>E aí! Eu sou João Victor Macêdo.</h1>
 
 **`Estudante de Sistemas de Informação`**
 
